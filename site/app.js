@@ -1,5 +1,5 @@
-import { questions, tables } from "./data.js";
-import { run } from "./sql.js";
+import { questions, tables } from "./data.js?v=2";
+import { run } from "./sql.js?v=2";
 
 const $ = (id) => document.getElementById(id);
 const query = $("query");

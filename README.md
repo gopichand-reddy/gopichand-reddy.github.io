@@ -19,4 +19,6 @@ WHERE area = 'Healthcare'
 | `site/app.js` | Connects the console to the page |
 | `tests/sql.test.mjs` | Engine tests, including helpful messages for mistakes |
 
+After changing a file in `site`, raise its `?v=` number where it is linked, so returning visitors get the new copy.
+
 Run `npm test` for the tests, or `python -m http.server --directory site` to open the site locally. Pushing to `main` tests and deploys it.
