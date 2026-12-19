@@ -1,0 +1,6 @@
+{
+  "name": "gopichand-reddy.github.io",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test tests/sql.test.mjs" }
+}

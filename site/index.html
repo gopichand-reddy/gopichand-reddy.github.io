@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gopi Chand Reddy, data analyst</title>
+<meta name="description" content="Business data analyst working in SQL, Python, Power BI and Tableau. Query the resume, open live projects and read the code.">
+<meta property="og:title" content="Gopi Chand Reddy, data analyst">
+<meta property="og:description" content="A resume you can query with SQL, plus live projects.">
+<meta property="og:image" content="https://gopichand-reddy.github.io/images/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23111'/%3E%3Cpath d='M4 4l4 4-4 4' fill='none' stroke='%23ff4f00' stroke-width='2'/%3E%3Cpath d='M9 12h4' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400..600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+<nav class="wrap" aria-label="Main">
+  <a href="#projects">Projects</a>
+  <a href="#experience">Experience</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header class="wrap">
+  <h1>Gopi Chand Reddy</h1>
+  <p class="lead">Business data analyst with 5+ years in software, healthcare and IT services. This resume is a database, so go ahead and query it.</p>
+</header>
+
+<section class="wrap" aria-label="Query the resume">
+  <div class="console">
+    <div id="questions" class="questions" role="group" aria-label="Questions to ask"></div>
+    <div class="work">
+      <form id="form">
+        <label for="query">SQL query</label>
+        <textarea id="query" rows="6" spellcheck="false" autocapitalize="off" autocomplete="off">SELECT name, question, link
+FROM projects</textarea>
+        <div class="actions">
+          <button type="submit">Run query</button>
+          <span class="hint">or press Ctrl + Enter</span>
+        </div>
+        <p class="tables">Tables: <span id="tables">projects, experience, skills, education</span></p>
+      </form>
+      <div class="output">
+        <p id="status" role="status"></p>
+        <div id="result" class="result"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <section id="projects">
+    <h2>Projects you can open</h2>
+    <p class="note">Personal projects built on synthetic data, with the code and tests on GitHub.</p>
+
+    <article class="feature">
+      <a class="shot" href="https://gopichand-reddy.github.io/operations-performance-dashboard/"><img src="images/operations.webp" width="963" height="900" alt="Dashboard with the headline: Revenue rose 9.2%, and profit rose 7.4%"></a>
+      <div>
+        <h3>Operations performance dashboard</h3>
+        <p>Shows how a manufacturer's profit changed and why. It splits the change into price, volume and cost, then points to the plant and product line that need attention.</p>
+        <p class="stack">SQL, Python, JavaScript</p>
+        <p class="links"><a class="primary" href="https://gopichand-reddy.github.io/operations-performance-dashboard/">Open the live dashboard</a> <a href="https://github.com/gopichand-reddy/operations-performance-dashboard">Read the code</a></p>
+      </div>
+    </article>
+
+    <div class="trio">
+      <article>
+        <img src="images/subscriptions.webp" width="1000" height="493" loading="lazy" alt="Heatmap of customer retention by signup quarter">
+        <h3><a href="https://github.com/gopichand-reddy/saas-subscription-analytics">Subscription analytics</a></h3>
+        <p>Finds who is likely to cancel and tests a new onboarding flow. The riskiest 10% of customer-months held 32% of churn.</p>
+        <p class="stack">SQL, Python, SciPy, Streamlit</p>
+      </article>
+      <article>
+        <img src="images/claims.webp" width="1000" height="396" loading="lazy" alt="Bar chart of payments to review by audit rule">
+        <h3><a href="https://github.com/gopichand-reddy/healthcare-claims-analytics">Healthcare claims analytics</a></h3>
+        <p>Audits 104,461 claims for billing errors, then measures readmissions and gaps in preventive care.</p>
+        <p class="stack">SQL, Python</p>
+      </article>
+      <article>
+        <img src="images/demand.webp" width="1000" height="426" loading="lazy" alt="Line chart of weekly demand with an eight-week forecast">
+        <h3><a href="https://github.com/gopichand-reddy/inventory-demand-forecasting">Inventory demand forecasting</a></h3>
+        <p>Combines orders from two systems, forecasts demand and writes an Excel order plan. Error was 22.6%, against 34.2% for repeating last year.</p>
+        <p class="stack">SQL, Python, Excel</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <ol class="roles">
+      <li>
+        <div><h3>Adobe</h3><p>Data Analyst, San Jose, CA</p><p class="dates">June 2025 to present</p></div>
+        <ul>
+          <li>Analyze Creative Cloud subscription and usage data in Snowflake to find churn patterns and feature adoption trends.</li>
+          <li>Design Power BI dashboards for trial conversion, renewals, acquisition cost and recurring revenue.</li>
+          <li>Run A/B tests in Python and SciPy on onboarding changes before release.</li>
+        </ul>
+      </li>
+      <li>
+        <div><h3>Humana</h3><p>Data Analyst, Louisville, KY</p><p class="dates">August 2024 to May 2025</p></div>
+        <ul>
+          <li>Examined claims and eligibility records in SQL Server for duplicates, incorrect payments and billing code problems.</li>
+          <li>Created Tableau dashboards for admissions, emergency visits, readmissions and treatment cost.</li>
+          <li>Compared care records with HEDIS criteria to find members who needed follow-up.</li>
+        </ul>
+      </li>
+      <li>
+        <div><h3>HCLTech</h3><p>Data Analyst, Hyderabad, India</p><p class="dates">January 2021 to November 2023</p></div>
+        <ul>
+          <li>Developed ETL pipelines in Azure Data Factory and SSIS to bring operational records into data warehouses.</li>
+          <li>Set up automated data quality checks in Alteryx and tuned slow SQL Server procedures.</li>
+          <li>Automated inventory demand forecasts with Excel VBA and regression.</li>
+        </ul>
+      </li>
+    </ol>
+    <div class="school">
+      <h3>Education</h3>
+      <p>Master's in Computer Science, University of Central Missouri</p>
+      <p>Bachelor's in Computer Science, Anil Neerukonda Institute of Technology and Sciences</p>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Have a question the database can't answer?</h2>
+    <p class="links"><a class="primary" href="https://www.linkedin.com/in/gopi-reddy-marella">Message me on LinkedIn</a> <a href="https://github.com/gopichand-reddy">See my GitHub</a></p>
+  </div>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
