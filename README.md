@@ -1,6 +1,6 @@
 # gopichand-reddy.github.io
 
-My personal site: a resume you can query with SQL. **[Open it](https://gopichand-reddy.github.io/)**
+My personal site: an anime-style resume you can query with SQL. **[Open it](https://gopichand-reddy.github.io/)**
 
 ![The site](site/images/preview.jpg)
 

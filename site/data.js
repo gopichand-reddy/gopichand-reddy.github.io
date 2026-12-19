@@ -13,6 +13,14 @@ export const tables = {
     { company: "Humana", title: "Data Analyst", location: "Louisville, KY", started: "2024-08", ended: "2025-05", industry: "Healthcare", focus: "Claims, Tableau, HEDIS care gaps" },
     { company: "HCLTech", title: "Data Analyst", location: "Hyderabad, India", started: "2021-01", ended: "2023-11", industry: "IT services", focus: "ETL, data quality, forecasting" },
   ],
+  // Figures come from the resume.
+  results: [
+    { result: "Less processing time", percent: 40, source: "HCLTech" },
+    { result: "Higher operational efficiency", percent: 30, source: "Adobe" },
+    { result: "Faster project delivery", percent: 30, source: "Humana" },
+    { result: "More revenue from engagement and retention", percent: 25, source: "Career summary" },
+    { result: "Better team efficiency", percent: 20, source: "Career summary" },
+  ],
   skills: [
     { skill: "SQL", area: "Analysis", used_in: "All roles and projects" },
     { skill: "Python", area: "Analysis", used_in: "Adobe, all projects" },
@@ -43,6 +51,7 @@ export const tables = {
 export const questions = [
   ["What have you built?", "SELECT name, question, link\nFROM projects"],
   ["Where have you worked?", "SELECT company, title, focus, started, ended\nFROM experience\nORDER BY started DESC"],
+  ["What results did you get?", "SELECT result, source, percent\nFROM results\nORDER BY percent DESC"],
   ["What are you good at?", "SELECT area, COUNT(*)\nFROM skills\nGROUP BY area\nORDER BY count DESC"],
   ["Do you know healthcare data?", "SELECT skill, used_in\nFROM skills\nWHERE area = 'Healthcare'"],
   ["Where did you use Excel?", "SELECT skill, area, used_in\nFROM skills\nWHERE skill LIKE '%excel%'"],

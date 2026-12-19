@@ -6,30 +6,34 @@
 <title>Gopi Chand Reddy, data analyst</title>
 <meta name="description" content="Business data analyst working in SQL, Python, Power BI and Tableau. Query the resume, open live projects and read the code.">
 <meta property="og:title" content="Gopi Chand Reddy, data analyst">
-<meta property="og:description" content="A resume you can query with SQL, plus live projects.">
+<meta property="og:description" content="An anime-style resume you can query with SQL, plus live projects.">
 <meta property="og:image" content="https://gopichand-reddy.github.io/images/preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23111'/%3E%3Cpath d='M4 4l4 4-4 4' fill='none' stroke='%23ff4f00' stroke-width='2'/%3E%3Cpath d='M9 12h4' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%231a1440'/%3E%3Cpath d='M4 4l4 4-4 4' fill='none' stroke='%23ff4f8b' stroke-width='2'/%3E%3Cpath d='M9 12h4' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400..600&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&amp;family=M+PLUS+Rounded+1c:wght@500;700;800&amp;display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#projects">Skip to projects</a>
-<nav class="wrap" aria-label="Main">
-  <a href="#projects">Projects</a>
-  <a href="#experience">Experience</a>
-  <a href="#contact">Contact</a>
-</nav>
-
-<header class="wrap">
-  <h1>Gopi Chand Reddy</h1>
-  <p class="lead">Business data analyst with 5+ years in software, healthcare and IT services. This resume is a database, so go ahead and query it.</p>
+<a class="skip" href="#experience">Skip to experience</a>
+<header class="hero">
+  <img class="scene" src="images/hero.svg" alt="">
+  <nav class="wrap" aria-label="Main">
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="wrap title">
+    <p class="kana" lang="ja" aria-hidden="true">データ分析</p>
+    <h1>Gopi Chand Reddy</h1>
+    <p class="lead">Business data analyst. I read the story hidden in the numbers, then help people act on it.</p>
+  </div>
 </header>
 
 <section class="wrap" aria-label="Query the resume">
   <div class="console">
+    <h2 class="speaker">Ask me anything</h2>
     <div id="questions" class="questions" role="group" aria-label="Questions to ask"></div>
     <div class="work">
       <form id="form">
@@ -40,7 +44,7 @@ FROM projects</textarea>
           <button type="submit">Run query</button>
           <span class="hint">or press Ctrl + Enter</span>
         </div>
-        <p class="tables">Tables: <span id="tables">projects, experience, skills, education</span></p>
+        <p class="tables">Tables: <span id="tables">projects, experience, results, skills, education</span></p>
       </form>
       <div class="output">
         <p id="status" role="status"></p>
@@ -51,9 +55,77 @@ FROM projects</textarea>
 </section>
 
 <main class="wrap">
+  <section id="experience">
+    <h2>The story so far</h2>
+    <dl class="stats">
+      <div><dt>years of experience</dt><dd>5+</dd></div>
+      <div><dt>revenue growth through engagement and retention strategy</dt><dd>25%</dd></div>
+      <div><dt>better team efficiency from performance insights</dt><dd>20%</dd></div>
+    </dl>
+    <ol class="arcs">
+      <li class="arc a3">
+        <div class="burst"><p><strong>30%</strong> <span>higher operational efficiency</span></p></div>
+        <div class="story">
+          <p class="episode">Episode 3</p>
+          <h3>Adobe</h3>
+          <p class="meta">Data Analyst, San Jose, CA<br>June 2025 to present</p>
+          <p class="intro">I help product teams see why customers stay, leave or upgrade.</p>
+          <ul>
+            <li>Built a decision-making framework from economics and data science principles. It raised operational efficiency by 30% and improved predictive maintenance on critical systems.</li>
+            <li>Built a data visualization platform with real-time analytics, so stakeholders can act on current figures.</li>
+            <li>Analyze Creative Cloud subscription and usage data in Snowflake to find churn patterns and feature adoption trends.</li>
+            <li>Design Power BI dashboards with DAX measures for trial conversion, renewals, acquisition cost and recurring revenue by product.</li>
+            <li>Run A/B tests on onboarding changes, measuring conversion differences and statistical significance before release.</li>
+            <li>Segment customers by engagement, tenure and purchases to guide targeted retention campaigns.</li>
+          </ul>
+          <p class="stack">Snowflake, SQL, Power BI, DAX, Python, Pandas, SciPy</p>
+        </div>
+      </li>
+      <li class="arc a2">
+        <div class="burst"><p><strong>30%</strong> <span>faster project delivery</span></p></div>
+        <div class="story">
+          <p class="episode">Episode 2</p>
+          <h3>Humana</h3>
+          <p class="meta">Data Analyst, Louisville, KY<br>August 2024 to May 2025</p>
+          <p class="intro">I checked that claims were paid correctly and that members got the care they were due.</p>
+          <ul>
+            <li>Led project management improvements using agile methods, making project delivery 30% faster and more efficient.</li>
+            <li>Examined medical claims and eligibility records to find duplicate submissions, incorrect payments and inconsistent billing codes.</li>
+            <li>Created Tableau dashboards for inpatient admissions, emergency visits, readmissions and treatment cost by region and age group.</li>
+            <li>Protected member data under HIPAA with masking, role-based access and de-identification.</li>
+            <li>Compared encounters, diagnoses and screenings with HEDIS criteria to find members who needed follow-up.</li>
+          </ul>
+          <p class="stack">SQL Server, Tableau, HIPAA, HEDIS, Agile</p>
+        </div>
+      </li>
+      <li class="arc a1">
+        <div class="burst"><p><strong>40%</strong> <span>less processing time</span></p></div>
+        <div class="story">
+          <p class="episode">Episode 1</p>
+          <h3>HCLTech</h3>
+          <p class="meta">Data Analyst, Hyderabad, India<br>January 2021 to November 2023</p>
+          <p class="intro">I turned scattered operational records into data that teams could trust.</p>
+          <ul>
+            <li>Applied structured problem solving to modernize legacy systems, cutting processing time by 40% across multiple teams.</li>
+            <li>Developed ETL pipelines that brought records from databases and flat files into central data warehouses.</li>
+            <li>Set up automated checks for missing values, inconsistent formats and broken references before data moved downstream.</li>
+            <li>Tuned complex SQL Server procedures using execution plans, indexing and query restructuring.</li>
+            <li>Automated inventory demand forecasts with regression to guide purchasing.</li>
+          </ul>
+          <p class="stack">Azure Data Factory, SSIS, Alteryx, SQL Server, Excel VBA</p>
+        </div>
+      </li>
+    </ol>
+    <div class="school">
+      <h3>Training arc</h3>
+      <p><strong>Master's in Computer Science</strong><br>University of Central Missouri</p>
+      <p><strong>Bachelor's in Computer Science</strong><br>Anil Neerukonda Institute of Technology and Sciences</p>
+    </div>
+  </section>
+
   <section id="projects">
-    <h2>Projects you can open</h2>
-    <p class="note">Personal projects built on synthetic data, with the code and tests on GitHub.</p>
+    <h2>Side quests</h2>
+    <p class="note">Personal projects you can open, built on synthetic data with the code and tests on GitHub.</p>
 
     <article class="feature">
       <a class="shot" href="https://gopichand-reddy.github.io/operations-performance-dashboard/"><img src="images/operations.webp" width="963" height="900" alt="Dashboard with the headline: Revenue rose 9.2%, and profit rose 7.4%"></a>
@@ -86,46 +158,12 @@ FROM projects</textarea>
       </article>
     </div>
   </section>
-
-  <section id="experience">
-    <h2>Experience</h2>
-    <ol class="roles">
-      <li>
-        <div><h3>Adobe</h3><p>Data Analyst, San Jose, CA</p><p class="dates">June 2025 to present</p></div>
-        <ul>
-          <li>Analyze Creative Cloud subscription and usage data in Snowflake to find churn patterns and feature adoption trends.</li>
-          <li>Design Power BI dashboards for trial conversion, renewals, acquisition cost and recurring revenue.</li>
-          <li>Run A/B tests in Python and SciPy on onboarding changes before release.</li>
-        </ul>
-      </li>
-      <li>
-        <div><h3>Humana</h3><p>Data Analyst, Louisville, KY</p><p class="dates">August 2024 to May 2025</p></div>
-        <ul>
-          <li>Examined claims and eligibility records in SQL Server for duplicates, incorrect payments and billing code problems.</li>
-          <li>Created Tableau dashboards for admissions, emergency visits, readmissions and treatment cost.</li>
-          <li>Compared care records with HEDIS criteria to find members who needed follow-up.</li>
-        </ul>
-      </li>
-      <li>
-        <div><h3>HCLTech</h3><p>Data Analyst, Hyderabad, India</p><p class="dates">January 2021 to November 2023</p></div>
-        <ul>
-          <li>Developed ETL pipelines in Azure Data Factory and SSIS to bring operational records into data warehouses.</li>
-          <li>Set up automated data quality checks in Alteryx and tuned slow SQL Server procedures.</li>
-          <li>Automated inventory demand forecasts with Excel VBA and regression.</li>
-        </ul>
-      </li>
-    </ol>
-    <div class="school">
-      <h3>Education</h3>
-      <p>Master's in Computer Science, University of Central Missouri</p>
-      <p>Bachelor's in Computer Science, Anil Neerukonda Institute of Technology and Sciences</p>
-    </div>
-  </section>
 </main>
 
 <footer id="contact">
   <div class="wrap">
-    <h2>Have a question the database can't answer?</h2>
+    <h2>To be continued, with you?</h2>
+    <p>Tell me about the role or the data problem you have in mind.</p>
     <p class="links"><a class="primary" href="mailto:reddy.gcmarella@gmail.com">reddy.gcmarella@gmail.com</a> <a href="https://github.com/gopichand-reddy">See my GitHub</a></p>
   </div>
 </footer>
